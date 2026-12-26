@@ -2,7 +2,7 @@
 
 Choisissez le serveur DNS de votre téléviseur Android TV / Google TV, de votre box Android ou de votre téléphone, en quelques clics avec la télécommande.
 
-- Catalogue de résolveurs publics gratuits (Cloudflare, Google, Quad9, AdGuard, Control D, CleanBrowsing, DNS4EU, CIRA…) et serveurs personnalisés.
+- Catalogue de résolveurs publics gratuits (Cloudflare, Google, AdGuard, Control D, CleanBrowsing, DNS4EU, CIRA…) et serveurs personnalisés.
 - DNS chiffré (DNS-over-HTTPS, DNS-over-TLS) lorsque le fournisseur le propose.
 - Sans root, sans publicité, sans collecte de données.
 - Android 7.0 ou plus récent.
